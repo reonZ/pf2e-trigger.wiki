@@ -6,7 +6,7 @@ This module helps you generate triggers by pairing events with conditions and ac
 
 # Trigger
 
-A trigger is a workflow blueprint composed of different nodes connected to each other.
+A trigger is a workflow blueprint composed of different nodes connected to each other and triggered by an event.
 
 # Sub-Trigger
 
